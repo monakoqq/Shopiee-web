@@ -7,13 +7,13 @@
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
-  color: #333;
+  color: #64cc1e;
   background-color: #fafafa;
 }
 
 header {
-  background-color: #94c669;
-  color: white;
+  background-color: #245347;
+  color: rgb(44, 202, 52);
   padding: 1.2rem;
   text-align: center;
   position: fixed;
@@ -34,7 +34,7 @@ nav ul {
 }
 
 nav a, .cart-icon {
-  color: white;
+  color: rgb(185, 43, 43);
   text-decoration: none;
   font-weight: 500;
   background: none;
@@ -53,7 +53,7 @@ nav a, .cart-icon {
 }
 
 #cart-count {
-  background: #e74c3c;
+  background: #0ae666;
   color: white;
   border-radius: 50%;
   width: 20px;
@@ -114,7 +114,7 @@ footer {
 }
 
 .product-card {
-  background: white;
+  background: rgb(41, 111, 116);
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   padding: 1.2rem;
@@ -139,7 +139,7 @@ footer {
 
 button {
   background-color: #94c669;
-  color: white;
+  color: rgb(193, 221, 36);
   border: none;
   padding: 0.5rem 1rem;
   border-radius: 4px;
@@ -170,7 +170,7 @@ button:hover {
 }
 
 .modal-content {
-  background: white;
+  background: rgb(189, 30, 30);
   padding: 2rem;
   border-radius: 8px;
   width: 90%;
@@ -215,4 +215,20 @@ button:hover {
   .product-card {
     width: 90%;
   }
+}
+header h1, header nav a, .product-card button {
+  color: #fff;
+}
+
+.product-card {
+  background-color: #fff;
+  color: #222;
+}
+
+.product-card .price {
+  color: #822c25;
+}
+
+.product-card button {
+  background-color: #245347;
 }
